@@ -1,9 +1,9 @@
 ![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
-# Qiz It!
+# BattleQuiz
 
 ## Introducción
 
-Qiz It es un proyecto integrador basado en un juego de preguntas y respuestas propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra respuesta es este juego de estrategia para 4 jugadores que pone a prueba tus conocimientos y capacidad para tomar decisiones. Para ganar no basta con que seas el mas listo, si no que tambien has de ser el mejor estratega.
+BattleQuiz es un proyecto integrador basado en un juego de preguntas y respuestas propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra respuesta es este juego de estrategia para 4 jugadores que pone a prueba tus conocimientos y capacidad para tomar decisiones. Para ganar no basta con que seas el mas listo, si no que también has de ser el mejor estratega.
 
 
 ## Requisitos
@@ -32,9 +32,9 @@ Qiz It es un proyecto integrador basado en un juego de preguntas y respuestas pr
 
 Para llevar a cabo las pruebas y poder testear el juego vamos a usar varios dispositivos
 
-### Fisicos
+### Físicos
 
-* Moviles: Samsumg Galaxy 4, HTC One M7
+* Moviles: Samsumg Galaxy S5, HTC One M7
 * Tablets: Google Nexus 10
 
 ### Virtuales
@@ -134,13 +134,13 @@ http://www.fontsquirrel.com/fonts/HVD-Comic-Serif-Pro
 
 ### Mecánica de juego
 
-La partida empieza con cada jugador en una esquina coloreada de su respectivo color. En el turno de cada jugador este puede moverse a una casilla adyacente (arriba, abajo, izquierda, derecha) siempre y cuando responda una pregunta; si lo hace correctamente entonces se considera un movimiento valido y se mueve a la nueva posición coloreando esta de su color. Acto seguido podra seguir intentando moverse y asi hasta que falle. Cada casilla suma puntos.
+La partida empieza con cada jugador en una esquina coloreada de su respectivo color. En el turno de cada jugador este puede moverse a una casilla adyacente (arriba, abajo, izquierda, derecha) siempre y cuando responda una pregunta; si lo hace correctamente entonces se considera un movimiento valido y se mueve a la nueva posición coloreando esta de su color. Acto seguido podrá seguir intentando moverse y así hasta que falle. Cada casilla suma puntos.
 
 En cualquier momento el jugador activo puede usar uno de los objetos equipados (cada objeto tiene solo 1 uso durante la partida actual).
 
-Ningun jugador puede pisar ninguna casilla coloreada, sea del color que sea, ni tan siquiera siendo el suyo propio.
+Ningún jugador puede pisar ninguna casilla coloreada, sea del color que sea, ni tan siquiera siendo el suyo propio.
 
 La partida acaba cuando (SOLO MODE):
 
 1. SUDDEN DEATH MODE: Cuando un jugador falla ya no juega mas. Se acaba cuando los 4 ya no pueden hacer movimientos y gana el que ha sumado mas puntos.
-2. CLASSIC MODE: Cuando ningun jugador puede moverse se acaba la partida y gana el jugador que haya sumado mas puntos.
+2. CLASSIC MODE: Cuando ningún jugador puede moverse se acaba la partida y gana el jugador que haya sumado mas puntos.
