@@ -1,4 +1,13 @@
 # Changelog
-- **Splash Screen:** Custom ProgressBar cambiada por ProgressWheel (Diseño mas atractivo).
-- **Menu Settings:** Ventana de dialogo settings cambiada por menu settings horizontal "Drop-Left". Integrado de momento unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. Dicho menú incluye: Musica On/Off, Fx On/Off, LogOut.
-- **Botones Back y aspas:** Han sido eliminados (Android ya dispone de un boton Back haciendo que su diseño fuera innecesario y redundante).
+- **Splash Screen:** Custom ProgressBar cambiada por ProgressWheel (Diseño mas atractivo). (Patri)
+- **Menu Settings:** Ventana de dialogo settings cambiada por menu settings horizontal "Drop-Left". Integrado de momento unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. Dicho menú incluye: Musica On/Off (100% funcional), Fx On/Off, LogOut (100% funcional). (Patri)
+- **Botones Back y aspas:** Han sido eliminados (Android ya dispone de un boton Back haciendo que su diseño fuera innecesario y redundante). (Patri)
+- **Dummy music:** integrada para pruebas. (Patri)
+- **Ventana Login:** implementada (Smartphone+Tablet) (Patri)
+- **Logeo:** en la nube con Parse.com añadido. (Dani)
+- **Ventana Sign Up:** implementada (Smartphone+Tablet). (Patri)
+- **Registro:** en la nube con Parse.com añadido. (Dani)
+- **Ventana Shop:** implementada (Smartphone). (Dani)
+- **Ventana Multiplayer:** implementada (Smartphone+Tablet). (Miguel)
+- **Ventana Game:** implementada con dummy listeners para pruebas (Smartphone+Tablet). (Patri)
+- **Tablets:** Layouts adaptados
