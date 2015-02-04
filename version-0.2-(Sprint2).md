@@ -16,7 +16,7 @@ Interface
 - **Custom Buttons:** Custom XMLs para buttons -> buttonlogin.xml - buttonregister.xml - edittext.xml (Patri), buttonpressed.xml - buttonmenu.xml. (Dani)
 - **Custom Class (FontsOverride):**Permite cambiar la fuente usada en las interfaces de manera facil y rapida. (Dani)
 - **Custom Class (SquareImageView):**Permite que el tamaño de las casillas del tablero de juego se genere con dimensiones diferentes en función del dispositivo usado y de los dp de este. (Patri)  
-- **Custom Class (ProgressWheel):**ProgressWhell facilmente customizable. (Patri)
+- **Custom Class (ProgressWheel):**ProgressWheel para la SplashScreen. (Patri)
 
 
 Funcionales
