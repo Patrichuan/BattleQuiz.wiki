@@ -40,8 +40,7 @@ Animaciones
 - **Animacion Settings:** Animación Drop-Left de menu Settings. (Patri)
 - **Animación Shop-Fragment:** Animación. (Dani)
 
-
-# Pruebas
+Pruebas
 ---------
 
 - **GameScreen:** Uso de dummy listeners para pruebas (Patri)
@@ -49,7 +48,7 @@ Animaciones
 - **Menu Settings:** Cambios continuos de activities mezclando combinaciones de settings y salida y entrada a la app continuas para verificar que la musica y el sistema de logeo se comportan como deberian. (Patri)
 - **Loggin In/Out:** Logeos y deslogeos combinados con reinicios de la App y revisiones del stack para comprobar el correcto funcionamiento del sistema. (Patri)
 
-# Otros
+Otros
 -------
 
 - **Strings:** Externalización de strings para facilitar la internacionalización de la aplicación en un futuro. (Patri)
