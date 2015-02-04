@@ -6,7 +6,7 @@ Interface
 - **Splash Screen:** Custom ProgressBar cambiada por ProgressWheel (Diseño mas atractivo). (Patri)
 - **Menu Settings:** Ventana de dialogo settings cambiada por menu settings horizontal "Drop-Left". Integrado de momento unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. (Patri)
 - **Iconos Menu Settings:** Diseño de nuevos iconos (LogOut, Music On/Off, FX On/Off). (Patri)
-- **Botones Back y Aspas:** Han sido eliminados (Android ya dispone de un boton Back haciendo que su diseño fuera innecesario Class (FontOverride):**Permite cambiar la fuente de todos los elementos de la interfaz para asi poder usar la fuente HVD. (Dani)
+- **Botones Back y Aspas:** Han sido eliminados (Android ya dispone de un boton Back haciendo que su diseño fuera innecesario.
 - **Ventana Login:** implementada (Smartphone+Tablet) (Patri)
 - **Ventana Sign Up:** implementada (Smartphone+Tablet). (Patri)
 - **Ventana Shop:** implementada (Smartphone). (Dani)
