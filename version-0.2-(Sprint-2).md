@@ -52,3 +52,4 @@ Otros
 -------
 
 - **Strings:** Externalización de strings para facilitar la internacionalización de la aplicación en un futuro. (Patri)
+- **Signed Apk:** Creada signed apk. (Patri)
