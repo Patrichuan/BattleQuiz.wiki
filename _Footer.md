@@ -1,3 +1,3 @@
-Patricia Alonso
-Miguel Ruiz
-Daniel Rivero
+* Patricia Alonso
+* Miguel Ruiz
+* Daniel Rivero
