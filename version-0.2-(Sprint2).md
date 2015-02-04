@@ -36,3 +36,5 @@ Funcionales
 
 - **GameScreen:** Uso de dummy listeners para pruebas (Patri)
 - **Dummy music:** Uso de musica (no sera la final) integrada para pruebas. (Patri)
+- **Menu Settings:** Cambios continuos de activities mezclando combinaciones de settings y salida y entrada a la app continuas para verificar que la musica y el sistema de logeo se comportan como deberian. (Patri)
+- **Loggin In/Out:** Logeos y deslogeos combinados con reinicios de la App y revisiones del stack para comprobar el correcto funcionamiento del sistema.
