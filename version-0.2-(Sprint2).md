@@ -5,9 +5,8 @@ Interface
 
 - **Splash Screen:** Custom ProgressBar cambiada por ProgressWheel (Diseño mas atractivo). (Patri)
 - **Menu Settings:** Ventana de dialogo settings cambiada por menu settings horizontal "Drop-Left". Integrado de momento unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. (Patri)
-- **Iconos Menu Settings:** Diseño de nuevos iconos (LogOut, Music On/Off, FX On/Off).
-- **Botones Back y Aspas:** Han sido eliminados (Android ya dispone de un boton Back haciendo que su diseño fuera innecesario y redundante).
-- **Custom Font:** Se ha integrado la fuente HVD. (Dani)
+- **Iconos Menu Settings:** Diseño de nuevos iconos (LogOut, Music On/Off, FX On/Off). (Patri)
+- **Botones Back y Aspas:** Han sido eliminados (Android ya dispone de un boton Back haciendo que su diseño fuera innecesario Class (FontOverride):**Permite cambiar la fuente de todos los elementos de la interfaz para asi poder usar la fuente HVD. (Dani)
 - **Ventana Login:** implementada (Smartphone+Tablet) (Patri)
 - **Ventana Sign Up:** implementada (Smartphone+Tablet). (Patri)
 - **Ventana Shop:** implementada (Smartphone). (Dani)
@@ -15,7 +14,7 @@ Interface
 - **Ventana Multiplayer:** implementada (Smartphone+Tablet). (Miguel)
 - **Ventana Game:** implementada (Smartphone+Tablet). (Patri)
 - **Custom Buttons:** Custom XMLs para buttons -> buttonlogin.xml - buttonregister.xml - edittext.xml (Patri), buttonpressed.xml - buttonmenu.xml. (Dani)
-
+- **Custom Class (SquareImageView):**Permite que el tamaño de las casillas del tablero de juego se genere con dimensiones diferentes en función del dispositivo usado y de los dp de este. (Patri)  
 
 Funcionales
 -----------
@@ -24,8 +23,9 @@ Funcionales
 - **Logeo:** en la nube con Parse.com añadido. (Dani)
 - **Registro:** en la nube con Parse.com añadido. (Dani)
 - **Activity Stack:** Gestión del activities en el stack para evitar backs indeseados y la duplicidad de activities. (Patri)
-
-C
+- **Animacion Layouts:** Animación Left to Right y Right to Left de Layouts a la hora de navegar entre activities. (Patri)
+- **Animacion Settings:** Animación Drop-Left de menu Settings. (Patri)
+- **Animación Shop-Fragment:** Animación. (Dani)
 
 con dummy listeners para pruebas 
 - **Dummy music:** integrada para pruebas. (Patri)
