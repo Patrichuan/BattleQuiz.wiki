@@ -15,15 +15,13 @@ Interface
 - **Ventana SoloMode:** implementada. (Dani)
 - **Ventana Multiplayer:** implementada. (Miguel)
 - **Large_Layouts:** Todas las pantallas han sido adaptadas para su correcto funcionamiento en tablets (el layout shop en fase de pruebas). (Patri)
-- **Custom Buttons:** Custom XMLs para buttons -> buttonlogin.xml - buttonregister.xml - edittext.xml (Patri), buttonpressed.xml - buttonmenu.xml. (Dani)
-- **Custom Class (FontsOverride):**Permite cambiar la fuente usada en las interfaces de manera facil y rapida. (Dani)
-- **Custom Class (SquareImageView):**Permite que el tamaño de las casillas del tablero de juego se genere con dimensiones diferentes en función del dispositivo usado y de los dp de este. Combinado con el custom item gridview_item.xml permite el uso de capas en las casillas autoajustables. (Patri) 
-- **Custom Class (ProgressWheel):**ProgressWheel para la SplashScreen. (Patri)
-
 
 Funcionales
 -----------
-
+- **Custom Buttons para minimizar el uso de imagenes y agilizar la carga:** Custom XMLs para buttons -> buttonlogin.xml - buttonregister.xml - edittext.xml (Patri), buttonpressed.xml - buttonmenu.xml. (Dani)
+- **Custom Class (FontsOverride):**Permite cambiar la fuente usada en las interfaces de manera facil y rapida. (Dani)
+- **Custom Class (SquareImageView):**Permite que el tamaño de las casillas del tablero de juego se genere con dimensiones diferentes en función del dispositivo usado y de los dp de este. Combinado con el custom item gridview_item.xml permite el uso de capas autoajustables en dichas casillas. (Patri) 
+- **Custom Class (ProgressWheel):**ProgressWheel para la SplashScreen. (Patri)
 - **Menu Settings:** Musica On/Off (100% funcional), Fx On/Off, LogOut (100% funcional). (Patri)
 - **Logeo:** Logeo en la nube con Parse.com añadido. (Dani)
 - **Registro:** Logeo enn la nube con Parse.com añadido. (Dani)
