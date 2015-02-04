@@ -1,6 +1,6 @@
 # Changelog
-*Splash Screen: Custom ProgressBar cambiada por ProgressWheel (Diseño mas atractivo)
-*Menu Settings: Menu Horizontal Drop-Left integrado de momento unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. Dicho menú incluye:
+* Splash Screen: Custom ProgressBar cambiada por ProgressWheel (Diseño mas atractivo)
+* Menu Settings: Menu Horizontal Drop-Left integrado de momento unicamente en MainMenuScreen hasta poder hacer mas pruebas y asegurarnos de que el release a todas las pantallas es 100% fiable. Dicho menú incluye:
                  
 - Se ha incorporado en todas las pantallas un botón de "Settings" para activa/desactivar música, efectos y poder desloguear.
 - Se ha modificado la ventana emergente de "Settings".
