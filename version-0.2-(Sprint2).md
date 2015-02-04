@@ -14,7 +14,10 @@ Interface
 - **Ventana Multiplayer:** implementada (Smartphone+Tablet). (Miguel)
 - **Ventana Game:** implementada (Smartphone+Tablet). (Patri)
 - **Custom Buttons:** Custom XMLs para buttons -> buttonlogin.xml - buttonregister.xml - edittext.xml (Patri), buttonpressed.xml - buttonmenu.xml. (Dani)
+- **Custom Class (FontsOverride):**Permite cambiar la fuente usada en las interfaces de manera facil y rapida. (Dani)
 - **Custom Class (SquareImageView):**Permite que el tamaño de las casillas del tablero de juego se genere con dimensiones diferentes en función del dispositivo usado y de los dp de este. (Patri)  
+- **Custom Class (ProgressWheel):**ProgressWhell facilmente customizable. (Patri)
+
 
 Funcionales
 -----------
@@ -22,10 +25,14 @@ Funcionales
 - **Menu Settings:** Musica On/Off (100% funcional), Fx On/Off, LogOut (100% funcional). (Patri)
 - **Logeo:** en la nube con Parse.com añadido. (Dani)
 - **Registro:** en la nube con Parse.com añadido. (Dani)
-- **Activity Stack:** Gestión del activities en el stack para evitar backs indeseados y la duplicidad de activities. (Patri)
+- **Activity Stack:** Gestión del activities en el stack para evitar backs indeseados y duplicidad de activities. (Patri)
 - **Animacion Layouts:** Animación Left to Right y Right to Left de Layouts a la hora de navegar entre activities. (Patri)
 - **Animacion Settings:** Animación Drop-Left de menu Settings. (Patri)
 - **Animación Shop-Fragment:** Animación. (Dani)
+- **SharedPreferences:** Uso de SharedPreferences para poder guardar los valores escogidos del menu settings en todo momento y poder determinar el comportamiento de algunos elementos en función de la situación.
 
-con dummy listeners para pruebas 
-- **Dummy music:** integrada para pruebas. (Patri)
+# Pruebas
+---------
+
+- **GameScreen:** Uso de dummy listeners para pruebas (Patri)
+- **Dummy music:** Uso de musica (no sera la final) integrada para pruebas. (Patri)
