@@ -19,7 +19,7 @@ Optimización
 ------------
 
 - **Drawables adaptados:** Ahora cada drawable dispone de 4 versiones para optimizar el funcionamiento (hdpi, mdpi, xhdpi, xxhdpi). (Patri)
-- **Custom Buttons para minimizar el uso de imagenes y agilizar carga: buttonlogin.xml - buttonregister.xml - edittext.xml - buttonpressed.xml - buttonmenu.xml. (Dani y Patri)
+- **Custom Buttons:** Minimizado el uso de imagenes y mayor agilizacion en la carga: buttonlogin.xml - buttonregister.xml - edittext.xml - buttonpressed.xml - buttonmenu.xml. (Dani y Patri)
 - **Activity Stack:** Gestión del activities en el stack para evitar backs indeseados y duplicidad de activities que consuman memoria mediante un uso combinado de Flags tanto en activities como en el manifest. (Patri)
 
 Funcionales
