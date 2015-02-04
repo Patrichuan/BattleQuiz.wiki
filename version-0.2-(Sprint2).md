@@ -25,11 +25,11 @@ Funcionales
 - **Menu Settings:** Musica On/Off (100% funcional), Fx On/Off, LogOut (100% funcional). (Patri)
 - **Logeo:** en la nube con Parse.com añadido. (Dani)
 - **Registro:** en la nube con Parse.com añadido. (Dani)
-- **Activity Stack:** Gestión del activities en el stack para evitar backs indeseados y duplicidad de activities. (Patri)
+- **Activity Stack:** Gestión del activities en el stack para evitar backs indeseados y duplicidad de activities mediante un uso combinado de Flags tanto en activities como en el manifest. (Patri)
 - **Animacion Layouts:** Animación Left to Right y Right to Left de Layouts a la hora de navegar entre activities. (Patri)
 - **Animacion Settings:** Animación Drop-Left de menu Settings. (Patri)
 - **Animación Shop-Fragment:** Animación. (Dani)
-- **SharedPreferences:** Uso de SharedPreferences para poder guardar los valores escogidos del menu settings en todo momento y poder determinar el comportamiento de algunos elementos en función de la situación.
+- **SharedPreferences:** Uso de SharedPreferences para poder guardar los valores escogidos del menu settings en todo momento y poder determinar el comportamiento de algunos elementos en función de la situación. (Patri)
 
 # Pruebas
 ---------
@@ -37,4 +37,4 @@ Funcionales
 - **GameScreen:** Uso de dummy listeners para pruebas (Patri)
 - **Dummy music:** Uso de musica (no sera la final) integrada para pruebas. (Patri)
 - **Menu Settings:** Cambios continuos de activities mezclando combinaciones de settings y salida y entrada a la app continuas para verificar que la musica y el sistema de logeo se comportan como deberian. (Patri)
-- **Loggin In/Out:** Logeos y deslogeos combinados con reinicios de la App y revisiones del stack para comprobar el correcto funcionamiento del sistema.
+- **Loggin In/Out:** Logeos y deslogeos combinados con reinicios de la App y revisiones del stack para comprobar el correcto funcionamiento del sistema. (Patri)
