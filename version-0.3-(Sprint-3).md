@@ -4,7 +4,7 @@
 Interface
 ------------
 
-- **Ventana de preguntas:** Se lanza al clickear una casilla del tablero y contiene el texto de una pregunta al lanzar y el texto de sus 4 respuestas. **implementada.
+- **Ventana de preguntas:** Se lanza al clickear una casilla del tablero y contiene el texto de una pregunta al lanzar y el texto de sus 4 respuestas. implementada.
 - **Reloj de cuenta atrás para responder:** implementado.
 - **Ventana de logros:** implementada.
 - **Logica Tablero:** Se ha implementado la logica para el tablero (simplificada)
