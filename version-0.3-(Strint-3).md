@@ -1,7 +1,7 @@
 
 # Changelog
 
-## Interface
+Interface
 ------------
 
 - **Ventana dialogo de preguntas:** implementada.
