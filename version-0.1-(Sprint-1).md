@@ -1,4 +1,4 @@
-![](https://github.com/Migueleando/QizIt/blob/master/Assets/Icon.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/Icon.png)
 # BattleQuiz
 
 ## Introducción
