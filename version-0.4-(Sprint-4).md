@@ -1,5 +1,7 @@
 # QR para la descarga
 
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/CodigoQRBattleQuiz.png)
+
 # Changelog
 
 Interface
@@ -15,4 +17,8 @@ Funcionalidades
 
 # Imagenes
 
-![](https://drive.google.com/file/d/0B_8ifdwYcN_YX3V5RFhOM2wxLWs/view?usp=sharing)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/180x120.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/320x180.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/512x512.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1024x500.png)
+![](https://github.com/Migueleando/QizIt/blob/master/Assets/Screenshots/1024x768.png)
