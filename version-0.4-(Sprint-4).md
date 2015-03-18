@@ -15,4 +15,4 @@ Funcionalidades
 
 # Imagenes
 
-![](https://drive.google.com/file/d/0B_8ifdwYcN_YX3V5RFhOM2wxLWs/view?usp=sharing)
+https://drive.google.com/file/d/0B_8ifdwYcN_YX3V5RFhOM2wxLWs/view?usp=sharing
